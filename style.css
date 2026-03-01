@@ -1,0 +1,46 @@
+body{
+    font-family: "Poppins", sans-serif;
+}
+h1{
+    font-size: 50px;
+}
+.name_heighlight{
+    color: orange;
+}
+.half_width{
+    width: 40%;
+    float: left;
+}
+.half_width{
+    width: 40%;
+    float: left;
+    margin-left: 5%;
+    padding-left: 2%;
+}
+.half_width img{
+    width: 80%;
+    border-radius: 50%;
+}
+.link_button{
+    text-decoration: none;
+    background-image: linear-gradient(45deg, lightSalmon, tomato);
+    padding: 10px 20px;
+    border-radius: 5px;
+    color:#fff;
+    font-weight: Bold;
+}
+.single_experience{
+    box-shadow: 10px 10px 40px gray;
+    border-radius: 5px;
+    height: 80%;
+}
+#full_stack{
+    border-left: 7px solid;
+    border-image: linear-gradient(lightsalmon, tomato);
+    border-image-slice: 1;
+}
+#baby_wev{
+    border-left: 7px solid;
+    border-image: linear-gradient(blue, cyan);
+    border-image-slice: 1;
+}
